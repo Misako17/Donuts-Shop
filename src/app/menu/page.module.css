@@ -1,0 +1,218 @@
+.menuPage {
+  background-color: #fde8f2;
+  min-height: 100vh;
+  padding-top: 40px;
+  font-family: inherit;
+}
+
+/* Hero სექცია */
+.heroSection {
+  max-width: 1100px;
+  margin: 0 auto 50px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.heroText {
+  max-width: 450px;
+}
+
+.title {
+  color: #b8298c;
+  font-size: 56px;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #a64d8a;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.heroImageWrapper {
+  width: 460px;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(184, 41, 140, 0.15);
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ფილტრის ღილაკები */
+.filterSection {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 45px;
+  padding: 0 20px;
+}
+
+.filterBtn {
+  background-color: #f8cce2;
+  color: #a6267d;
+  border: none;
+  padding: 10px 26px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filterBtn:hover {
+  background-color: #f0b1d1;
+}
+
+.activeBtn {
+  background-color: #b8298c;
+  color: #ffffff;
+}
+
+/* პროდუქტების ბადე */
+.gridSection {
+  max-width: 1100px;
+  margin: 0 auto 80px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 28px 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 8px 20px rgba(184, 41, 140, 0.08);
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.imageBox {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donutImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cardTitle {
+  color: #8f1d6b;
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.cardDesc {
+  color: #7a5c70;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.price {
+  color: #b8298c;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.addBtn {
+  background-color: #d95ba8;
+  color: #ffffff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.addBtn:hover {
+  background-color: #b8298c;
+}
+
+/* ქვედა ბანერი */
+.ctaBanner {
+  background: linear-gradient(90deg, #ff5ca8 0%, #e04896 100%);
+  padding: 50px 20px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.ctaTitle {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.ctaBtn {
+  background-color: #ffffff;
+  color: #d9388a;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.ctaBtn:hover {
+  transform: scale(1.05);
+}
+
+/* ადაპტაცია მობილურისა და პლანშეტისთვის */
+@media (max-width: 900px) {
+  .heroSection {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .heroImageWrapper {
+    width: 100%;
+    max-width: 460px;
+  }
+
+  .gridSection {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .gridSection {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 42px;
+  }
+}
