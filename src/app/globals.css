@@ -4,7 +4,9 @@
     box-sizing: border-box;
 }
 
-
+body {
+  background-color: #fdeaf2;
+}
 
 .info {
     display: flex;
@@ -23,53 +25,9 @@
     color: #a916b1;
 }
 
-.adv {
-    display: flex;
-    padding: 60px;
-   justify-content: space-around;
-   flex-wrap: wrap;
-}
-.adv-text {
-    flex: 1;
-    max-width: 50vw;
-}
-.adv h1 {
-    color: #c115a7;
-    font-size: 90px;
-    text-transform: uppercase;
-    font-family: Lucida Handwriting ;
-    padding-top: 60px;
-}
-.adv p {
-    width: 60%;
-    padding: 30px;
-    color: #e269c2;
-    font-weight: bold;
-    font-size: 20px;
-    font-family: Copperplate, Papyrus, fantasy;
-    font-style: italic;
-}
-.adv button {
-    padding: 17px;
-    background-color: #da69e2;
-    border-radius: 40px;
-    border: none;
-    margin: 15px;
-    font-size: 18px;
-    color: #f9def9;
-}
-.adv button:hover {
-    background-color: #fffaff;
-    color: #a916b1;
-}
-.donateImg {
-    flex: 1;
-    max-width: 550px;
-    /* transform: rotate(30deg); */
-    align-items: center;
-}
+
 .options {
-    background-color: #ffd7f8;
+    background-color: #fac4de;
     
 }
 .pink-sirop {
@@ -87,7 +45,7 @@ background-image: url('https://static.vecteezy.com/system/resources/thumbnails/0
     padding: 20px;
 }
 .type-of-donuts {
-    background-color: #fdeffea4;
+    background-color: #f8ebf9a4;
     border-radius: 50px;
     max-width: 25%;
     display: flex;

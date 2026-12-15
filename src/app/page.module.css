@@ -29,7 +29,7 @@
     max-width: 50vw;
 }
 .adv h1 {
-    color: #c115a7;
+    color: #f37aab;
     font-size: 90px;
     text-transform: uppercase;
     font-family: Lucida Handwriting ;
@@ -38,7 +38,7 @@
 .adv p {
     width: 60%;
     padding: 30px;
-    color: #e269c2;
+    color: #db5095;
     font-weight: bold;
     font-size: 20px;
     font-family: Copperplate, Papyrus, fantasy;
@@ -46,7 +46,7 @@
 }
 .adv button {
     padding: 17px;
-    background-color: #da69e2;
+    background-color: #f35fc4;
     border-radius: 40px;
     border: none;
     margin: 15px;
@@ -54,8 +54,8 @@
     color: #f9def9;
 }
 .adv button:hover {
-    background-color: #fffaff;
-    color: #a916b1;
+    background-color: #f8c8ea;
+    color: #b923aa;
 }
 .donateImg {
     flex: 1;
