@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useState } from 'react';
 import styles from './page.module.css';
-
+import Image from "next/image";
 const menuItems = [
   {
     id: 1,
@@ -66,7 +66,7 @@ const menuItems = [
     category: 'CLASSIC',
     price: '$3.00',
     description: 'Our signature light and airy donut covered in a sweet sugar glaze.',
-    image: 'null',
+    image: null ,
   },
   {
     id: 9,
@@ -151,7 +151,9 @@ export default function MenuPage() {
         {filteredItems.map((donut) => (
           <div key={donut.id} className={styles.card}>
             <div className={styles.imageBox}>
-              <img src={donut.image} alt={donut.name} className={styles.donutImg} />
+              <Image src={donut.image ? donut.image : "/assets/carielidonati.png"} alt={donut.name} className={styles.donutImg}
+              height={300}
+              width={300} />
             </div>
             <h3 className={styles.cardTitle}>{donut.name}</h3>
             <p className={styles.cardDesc}>{donut.description}</p>

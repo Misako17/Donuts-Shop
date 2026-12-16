@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 export default function Home() {
   return (
     <>
-     <div className={styles.adv}>
+      <div className={styles.adv}>
         <div className={styles.advText}>
           <h1>donuts</h1>
           <p>
@@ -14,7 +14,7 @@ export default function Home() {
           <button>Get Yours Now!</button>
         </div>
         <img
-          src="./assets/Screenshot_2026-11-07_235333-removebg-preview.png"
+          src="./assets/samidonati.png"
           alt="Donate img"
           className={styles.donateImg}
         />
@@ -24,9 +24,9 @@ export default function Home() {
         <section className="options-donuts">
           <div className="type-of-donuts">
             <img
-              src="./assets/Screenshot_2026-11-08_002840-removebg-preview.png"
+              src="./assets/classic.png"
               alt=""
-              className="classic-donut-img"
+              className="donut-image"
             />
             <h2>classic</h2>
             <p>
@@ -37,9 +37,9 @@ export default function Home() {
           </div>
           <div className="type-of-donuts">
             <img
-              src="./assets/Screenshot_2026-11-08_003214-removebg-preview.png"
+              src="./assets/adventure.png"
               alt=""
-              className="adventure-donut-img"
+              className="donut-image"
             />
             <h2>adventure</h2>
             <p>
@@ -51,9 +51,9 @@ export default function Home() {
           </div>
           <div className="type-of-donuts">
             <img
-              src="./assets/Screenshot_2026-11-08_003521-removebg-preview.png"
+              src="./assets/nadzvisxe.png"
               alt=""
-              className="seasons-donut-img"
+              className="donut-image"
             />
             <h2>seasons</h2>
             <p>

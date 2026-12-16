@@ -78,13 +78,7 @@ background-image: url('https://static.vecteezy.com/system/resources/thumbnails/0
     color: #901496;
 }
 
-.classic-donut-img {
-    max-width: 200px;
-    justify-content: center;
-}
-.adventure-donut-img {
+
+.donut-image {
 max-width: 230px;
-}
-.seasons-donut-img {
-    max-width: 300px;
 }
