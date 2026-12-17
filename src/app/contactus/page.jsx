@@ -15,7 +15,7 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
 
-  // 1. რეფრეშისას შენახული მესიჯების წამოღება
+
   useEffect(() => {
     const saved = localStorage.getItem("contactMessages");
     if (saved) {
@@ -27,7 +27,7 @@ export default function ContactPage() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  // 2. გაგზავნა სერვერზე (POST) და შენახვა localStorage-ში
+ 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
@@ -58,7 +58,7 @@ export default function ContactPage() {
     }
   };
 
-  // 3. წაშლა სერვერიდან (DELETE) და localStorage-დან
+ 
   const handleDelete = async (id) => {
     const res = await fetch("/api/contact", {
       method: "DELETE",
@@ -213,12 +213,12 @@ export default function ContactPage() {
           <div className={styles.mapBox}>
             <iframe
               title="Shop Location"
-              src="https://openstreetmap.org"
+              src="https://www.google.com/"
               className={styles.mapFrame}
               loading="lazy"
             />
             <a
-              href="https://google.com"
+              href="https://www.google.com/maps/place/Batumi/@41.6240067,41.6525937,12z/data=!3m1!4b1!4m6!3m5!1s0x406786304ea2d221:0x7a3053a9e12ea967!8m2!3d41.6460978!4d41.6404899!16zL20vMGMyNmc?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.mapLink}
@@ -229,7 +229,7 @@ export default function ContactPage() {
         </div>
       </div>
 
-      {/* გაგზავნილი შეტყობინებების სია */}
+      
       {sentMessages.length > 0 && (
         <section style={{ width: "100%", maxWidth: "960px", marginTop: "30px" }}>
           <h2 style={{ color: "#7c1854", marginBottom: "15px", textAlign: "center" }}>
