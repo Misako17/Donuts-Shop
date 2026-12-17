@@ -18,7 +18,7 @@ export default function Home() {
           alt="Donate img"
           className={styles.donateImg}
         />
-      </div>
+      </div> 
       <main className="options">
         <div className="pink-sirop"></div>
         <section className="options-donuts">

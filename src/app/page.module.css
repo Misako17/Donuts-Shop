@@ -18,29 +18,31 @@
   background-color: var(--background);
 }
 .adv {
-    display: flex;
-    padding: 60px;
-   justify-content: space-around;
-   flex-wrap: wrap;
-   background: #fdeaf2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px; 
+  background: #fdeaf2;
+  padding: 20px 40px;
 }
 .advText {
-    flex: 1;
-    max-width: 50vw;
+  flex: 1 1 320px; 
+  max-width: 600px;
 }
 .adv h1 {
     color: #f37aab;
-    font-size: 90px;
+   font-size: clamp(40px, 10vw, 90px); 
     text-transform: uppercase;
     font-family: Lucida Handwriting ;
     padding-top: 60px;
 }
 .adv p {
-    width: 60%;
-    padding: 30px;
+    width: 80%;
+    padding: 20px 0 0 10px;
     color: #db5095;
     font-weight: bold;
-    font-size: 20px;
+    font-size: clamp(10px, 4vw, 20px);
     font-family: Copperplate, Papyrus, fantasy;
     font-style: italic;
 }
@@ -49,8 +51,8 @@
     background-color: #f35fc4;
     border-radius: 40px;
     border: none;
-    margin: 15px;
-    font-size: 18px;
+    margin-top: 40px;
+    font-size: clamp(5px, 2vw, 18px);
     color: #f9def9;
 }
 .adv button:hover {
@@ -58,10 +60,11 @@
     color: #b923aa;
 }
 .donateImg {
-    flex: 1;
-    max-width: 550px;
-    /* transform: rotate(30deg); */
-    align-items: center;
+  flex: 1 1 300px; 
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
 }
 .main {
   display: flex;
@@ -193,3 +196,19 @@ a.secondary {
   padding: 0.1em 0.4em;
   border-radius: 6px;
 }
+
+@media (max-width: 1015px) {
+  .adv {
+    .adv {
+    justify-content: center; 
+  }
+
+  .advText {
+    text-align: center; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+  }
+  }
+}
+
