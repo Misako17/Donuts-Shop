@@ -1,0 +1,44 @@
+.footer {
+  background-color: #fdeaf2; 
+  color: #db5095;
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 2px solid #f8cde0; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.socialLink {
+  color: #c115a7;
+  background-color: #ffffff;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%; 
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(193, 21, 167, 0.12);
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.socialLink:hover {
+  background-color: #f37aab;
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+.footer p {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
