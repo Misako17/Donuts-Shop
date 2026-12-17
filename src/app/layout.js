@@ -44,6 +44,6 @@ const linksArray = [
   },
   {
     title: "contact us",
-    path: "/footer",
+    path: "/contactus",
   },
 ];

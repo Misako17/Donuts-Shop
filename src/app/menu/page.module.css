@@ -5,7 +5,6 @@
   font-family: inherit;
 }
 
-
 .heroSection {
   max-width: 1100px;
   margin: 0 auto 50px;
@@ -49,7 +48,6 @@
   object-fit: cover;
 }
 
-
 .filterSection {
   display: flex;
   justify-content: center;
@@ -79,7 +77,6 @@
   background-color: #b8298c;
   color: #ffffff;
 }
-
 
 .gridSection {
   max-width: 1100px;
@@ -160,7 +157,6 @@
   background-color: #b8298c;
 }
 
-
 .ctaBanner {
   background: linear-gradient(90deg, #ff5ca8 0%, #e04896 100%);
   padding: 50px 20px;
@@ -188,8 +184,17 @@
 
 .ctaBtn:hover {
   transform: scale(1.05);
+  background: #561646;
+  color: #ffdaeb;
+  font-weight: bolder;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.8),
+    0 0 22px rgba(255, 192, 225, 0.7),
+    0 0 35px rgba(255, 105, 180, 0.5);
+  box-shadow:
+    0 0 20px rgba(255, 255, 255, 0.6),
+    0 0 35px rgba(255, 180, 225, 0.8);
 }
-
 
 @media (max-width: 900px) {
   .heroSection {

@@ -1,0 +1,211 @@
+.wrapper {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #fdeaf2 0%, #fff5f9 100%);
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 30px;
+  padding: 36px 32px;
+  box-shadow: 0 12px 35px rgba(193, 21, 167, 0.12);
+  text-align: center;
+  border: 1px solid #f8d4e6;
+}
+
+.donutBadge {
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 14px;
+  background: #fdeaf2;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 38px;
+  box-shadow: 0 6px 15px rgba(243, 122, 171, 0.25);
+}
+
+.title {
+  color: #7c1854;
+  font-size: clamp(26px, 4vw, 32px);
+  font-weight: 800;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: #8c5875;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.inputGroup label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6b1d4a;
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #f2c6dc;
+  background-color: #ffffff;
+  font-size: 14px;
+  color: #4a1533;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.inputGroup input:focus {
+  border-color: #e23e8c;
+  box-shadow: 0 0 0 3px rgba(226, 62, 140, 0.12);
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.submitBtn {
+  margin-top: 8px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #f37aab 0%, #c11585 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(193, 21, 133, 0.28);
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.submitBtn:hover {
+  opacity: 0.93;
+  transform: translateY(-2px);
+}
+
+.loginText {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #7a4b66;
+}
+
+.loginText a {
+  color: #c11585;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.divider {
+  margin: 18px 0 14px;
+  font-size: 12px;
+  color: #a67c93;
+}
+
+.socialRow {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.socialBtn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #f2c6dc;
+  background: #ffffff;
+  color: #7c1854;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.socialBtn:hover {
+  transform: scale(1.08);
+}
+
+.errorMsg {
+  background: #ffe3ec;
+  color: #c9184a;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.successMsg {
+  background: #e3fcef;
+  color: #1b7a46;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.passwordWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.passwordWrapper input {
+  padding-right: 40px; /* ტექსტი რომ არ გადაეფაროს თვალის აიქონს */
+}
+
+.eyeBtn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  color: #8c5875;
+}
+
+.eyeBtn:hover {
+  opacity: 0.75;
+}
+
+
+
+@media (max-width: 500px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .card {
+    padding: 28px 20px;
+  }
+}
+
+

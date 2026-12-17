@@ -1,0 +1,250 @@
+.wrapper {
+  min-height: 85vh;
+  padding: 30px 20px 60px;
+  background: linear-gradient(180deg, #fdeaf2 0%, #fff5f9 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.headerSection {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logoBadge {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 14px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(243, 122, 171, 0.25);
+}
+
+.logoImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.title {
+  color: #7c1854;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: #8c5875;
+  font-size: clamp(14px, 2vw, 16px);
+}
+
+.mainCard {
+  width: 100%;
+  max-width: 960px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 30px;
+  padding: 32px;
+  box-shadow: 0 12px 35px rgba(193, 21, 167, 0.1);
+  border: 1px solid #f8d4e6;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 28px;
+}
+
+/* ფორმა */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inputGroup label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6b1d4a;
+}
+
+.inputGroup input,
+.inputGroup select,
+.inputGroup textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #f2c6dc;
+  background-color: #ffffff;
+  font-size: 14px;
+  color: #4a1533;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.inputGroup input:focus,
+.inputGroup select:focus,
+.inputGroup textarea:focus {
+  border-color: #e23e8c;
+  box-shadow: 0 0 0 3px rgba(226, 62, 140, 0.12);
+}
+
+.inputGroup textarea {
+  resize: vertical;
+}
+
+.submitBtn {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 13px 32px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #f37aab 0%, #c11585 100%);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(193, 21, 133, 0.25);
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.submitBtn:hover {
+  opacity: 0.93;
+  transform: translateY(-2px);
+}
+
+/* მარჯვენა სვეტი */
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.infoBox {
+  background-color: #fdeaf2;
+  border-radius: 22px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.iconCircle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  flex-shrink: 0;
+  box-shadow: 0 3px 8px rgba(193, 21, 167, 0.1);
+}
+
+.infoItem h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #7c1854;
+  margin: 0 0 2px;
+}
+
+.infoItem p {
+  font-size: 13px;
+  color: #8c5875;
+  margin: 0;
+}
+
+/* რუკის ბლოკი */
+.mapBox {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1.5px solid #f2c6dc;
+  height: 180px;
+}
+
+.mapFrame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mapLink {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.95);
+  color: #7c1854;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  white-space: nowrap;
+}
+
+.mapLink:hover {
+  background: #f37aab;
+  color: #ffffff;
+}
+
+.errorMsg {
+  background: #ffe3ec;
+  color: #c9184a;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.successMsg {
+  background: #e3fcef;
+  color: #1b7a46;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* რესპონსივი მობილურისთვის */
+@media (max-width: 768px) {
+  .mainCard {
+    grid-template-columns: 1fr;
+    padding: 24px 18px;
+  }
+
+  .submitBtn {
+    width: 100%;
+  }
+}
+.iconCircle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #c11585; /* SVG აიქონების ფერი */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 3px 8px rgba(193, 21, 167, 0.1);
+}
+
