@@ -121,9 +121,23 @@ const categories = ["ALL", "CLASSIC", "ADVENTURE", "SEASONS", "DRINKS"];
 export default function MenuPage() {
   const searchParams = useSearchParams();
   const categoryFromUrl = searchParams.get("category");
-
+  const [menuItems, setMenuItems] = useState([]);
+  const [loading, setLoading] = useState(true);
   const [selectedCategory, setSelectedCategory] = useState("ALL");
-
+  useEffect(() => {
+    async function fetchDonuts() {
+      try {
+        const res = await fetch("/api/donuts");
+        const data = await res.json();
+        setMenuItems(data);
+      } catch (error) {
+        console.error("Failed to fetch donuts:", error);
+      } finally {
+        setLoading(false);
+      }
+    }
+    fetchDonuts();
+  }, []);
   useEffect(() => {
     if (categoryFromUrl && categories.includes(categoryFromUrl)) {
       setSelectedCategory(categoryFromUrl);
@@ -166,27 +180,46 @@ export default function MenuPage() {
           </button>
         ))}
       </section>
-
-      <section className={styles.gridSection}>
-        {filteredItems.map((donut) => (
-          <div key={donut.id} className={styles.card}>
-            <div className={styles.imageBox}>
-              <Image
-                src={donut.image ? donut.image : "/assets/carielidonati.png"}
-                alt={donut.name}
-                className={styles.donutImg}
-                height={300}
-                width={300}
-              />
+      {loading ? (
+        <p
+          style={{
+            textAlign: "center",
+            padding: "40px",
+            color: "#c11585",
+            fontWeight: "bold",
+          }}
+        >
+          Loading sweet donuts...
+        </p>
+      ) : filteredItems.length === 0 ? (
+        <p style={{ textAlign: "center", padding: "40px", color: "#8c5875" }}>
+          No items found in this category yet!
+        </p>
+      ) : (
+        <section className={styles.gridSection}>
+          {filteredItems.map((donut) => (
+            <div key={donut.id} className={styles.card}>
+              <Link
+                href={`/menu/${donut.id}`}
+                style={{ textDecoration: "none", color: "inherit" }}
+              ></Link>
+              <div className={styles.imageBox}>
+                <Image
+                  src={donut.image ? donut.image : "/assets/carielidonati.png"}
+                  alt={donut.name}
+                  className={styles.donutImg}
+                  height={300}
+                  width={300}
+                />
+              </div>
+              <h3 className={styles.cardTitle}>{donut.name}</h3>
+              <p className={styles.cardDesc}>{donut.description}</p>
+              <span className={styles.price}>{donut.price}</span>
+              <button className={styles.addBtn}>ADD TO CART</button>
             </div>
-            <h3 className={styles.cardTitle}>{donut.name}</h3>
-            <p className={styles.cardDesc}>{donut.description}</p>
-            <span className={styles.price}>{donut.price}</span>
-            <button className={styles.addBtn}>ADD TO CART</button>
-          </div>
-        ))}
-      </section>
-
+          ))}
+        </section>
+      )}
       <section className={styles.ctaBanner}>
         <h2 className={styles.ctaTitle}>Craving Something Sweet?</h2>
         <Link href="/signup">
