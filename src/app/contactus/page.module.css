@@ -57,7 +57,7 @@
   gap: 28px;
 }
 
-/* ფორმა */
+
 .form {
   display: flex;
   flex-direction: column;
@@ -122,7 +122,7 @@
   transform: translateY(-2px);
 }
 
-/* მარჯვენა სვეტი */
+
 .rightColumn {
   display: flex;
   flex-direction: column;
@@ -170,7 +170,7 @@
   margin: 0;
 }
 
-/* რუკის ბლოკი */
+
 .mapBox {
   position: relative;
   border-radius: 22px;
@@ -224,7 +224,7 @@
   font-weight: 600;
 }
 
-/* რესპონსივი მობილურისთვის */
+
 @media (max-width: 768px) {
   .mainCard {
     grid-template-columns: 1fr;
@@ -240,7 +240,7 @@
   height: 38px;
   border-radius: 50%;
   background: #ffffff;
-  color: #c11585; /* SVG აიქონების ფერი */
+  color: #c11585; 
   display: flex;
   justify-content: center;
   align-items: center;
